@@ -3,10 +3,10 @@
     <channel>
         <title>Pointus Changelog</title>
         <item>
-            <title>Version 1.6.5</title>
-            <pubDate>Mon, 30 Nov 2026 14:22:48 +0100</pubDate>
-            <sparkle:version>79</sparkle:version>
-            <sparkle:shortVersionString>1.6.5</sparkle:shortVersionString>
+            <title>Version 1.6.9</title>
+            <pubDate>Tue, 08 Dec 2026 16:16:43 +0100</pubDate>
+            <sparkle:version>82</sparkle:version>
+            <sparkle:shortVersionString>1.6.9</sparkle:shortVersionString>
             <description><![CDATA[
 <!DOCTYPE html>
 <html lang="en">
@@ -155,9 +155,8 @@
     <span class="version">Version 2.4.0</span>
     <span class="date">May 18, 2026</span>
 </header-->
-<h3>New</h3>
+<h3>NEW</h3>
 <ul>
-
     <!-- Expandable bullet with deep details -->
     <li>
         <details>
@@ -166,7 +165,8 @@
                 <span class="toggle-hint">(+)</span>
             </summary>
             <div class="details-content">
-                Switch to Drawing mode to draw directly on top of your desktop windows and screen contents with a variety of drawing tools.<br>
+                Switch to Drawing mode to draw directly on top of your desktop windows and screen
+                contents with a variety of drawing tools.<br>
                 Drawings can be automatically saved and restored.<br>
             </div>
         </details>
@@ -175,23 +175,63 @@
     <li>
         <details>
             <summary>
-                <span class="title">Magic pointer mode (AI)</span>
+                <span class="title">Magic pointer (AI) mode</span>
                 <span class="toggle-hint">(+)</span>
             </summary>
             <div class="details-content">
-                Bring the AI of Magic pointer to your desktop. Activated with a wiggle of your mouse pointer or keyboard shortcut, select an area of your screen to be analyzed by any of the supported AI providers and models.<br>
-                Currently supporting Google Gemini, OpenAI, Anthropic Claude, xAI Grok (using your own API keys), Ollama (local) and basic Apple Vision.
+                Bring the AI of Magic pointer to your desktop. Activated with a wiggle of your mouse
+                pointer or keyboard shortcut, select an area of your screen to be analyzed by any of
+                the supported AI providers and models.<br>
+                Currently supporting Google Gemini, OpenAI, Anthropic Claude, xAI Grok (using your
+                own API keys), Ollama (local) and basic Apple Vision.
             </div>
         </details>
     </li>
     <li>
         <details>
             <summary>
-                <span class="title">Preview/demo of PRO presets</span>
+                <span class="title">12 new mouse trail effects</span>
                 <span class="toggle-hint">(+)</span>
             </summary>
             <div class="details-content">
-                You may now preview the looks and functionality of the PRO presets for a limited time without having the full PRO license. Purchase PRO for full configuration and unlimited usage.ﬂ
+                <ul>
+                    <li>
+                        Silk ribbon
+                    </li>
+                    <li>
+                        Chevrons
+                    </li>
+                    <li>
+                        Footprints
+                    </li>
+                    <li>
+                        Breadcrumbs
+                    </li>
+                    <li>
+                        Wake ripples
+                    </li>
+                    <li>
+                        Stardust
+                    </li>
+                    <li>
+                        Electric arc
+                    </li>
+                    <li>
+                        Confetti
+                    </li>
+                    <li>
+                        Double helix
+                    </li>
+                    <li>
+                        Dynamite fuse
+                    </li>
+                    <li>
+                        8-bit pixel blocks
+                    </li>
+                    <li>
+                        Sprouting vine
+                    </li>
+                </ul>
             </div>
         </details>
     </li>
@@ -202,7 +242,9 @@
                 <span class="toggle-hint">(+)</span>
             </summary>
             <div class="details-content">
-                Express your inner magician, princess or fairy - feel the magic by choosing between different magic wand styles that replace or accompanies your mouse pointer wherever it goes.
+                Express your inner magician, princess or fairy - feel the magic by choosing between
+                different magic wand styles that replace or accompanies your mouse pointer wherever
+                it goes.
             </div>
         </details>
     </li>
@@ -213,26 +255,26 @@
                 <span class="toggle-hint">(+)</span>
             </summary>
             <div class="details-content">
-                Add pop art explosions to your mouse clicks in different colors on the screen, paired with the obligatory POP!, ZAP!, BOOM! (or whatever you may prefer).
+                Add pop art explosions to your mouse clicks in different colors on the screen,
+                paired with the obligatory POP!, ZAP!, BOOM! (or whatever you may prefer).
             </div>
         </details>
     </li>
     <li>
         <details>
             <summary>
-                <span class="title">Autumn breeze & Falling leaves </span>
+                <span class="title">Autumn breeze & Falling leaves (preset + visualizer effect)</span>
                 <span class="toggle-hint">(+)</span>
             </summary>
             <div class="details-content">
                 New Autumn breeze preset & Falling leaves visualizer effect.
-                Let falling leaves give your screen that special autumn feeling whenever you click your mouse. Several different styles, colors and sizes are available. Let the leaves be impacted by the wind breeze, or just slowly fall to the ground and pile up in the bottom of the screen before slowly fading away.
+                Let falling leaves give your screen that special autumn feeling whenever you click
+                your mouse. Several different styles, colors and sizes are available. Let the leaves
+                be impacted by the wind breeze, or just slowly fall to the ground and pile up in the
+                bottom of the screen before slowly fading away.
             </div>
         </details>
     </li>
-    <!-- Simple standard bullet -->
-    <li></li>
-    <li></li>
-
     <!--li><details>
         <summary>
             <span class="title">Seasons background effect</span>
@@ -243,42 +285,56 @@
         </div>
     </details>
         </li-->
-    <li><details>
-        <summary>
-            <span class="title">Halloween (background effect)</span>
-            <span class="toggle-hint">(+)</span>
-        </summary>
-        <div class="details-content">
-            Give your screen a themed overlay with gnarled tree trunks, kreeping fog, spiderwebs, bats and drifting ghosts. Not as scary as it may sound. ;-)
-        </div>
-    </details></li>
-    <li><details>
-        <summary>
-            <span class="title">Auto launch at login.</span>
-            <span class="toggle-hint">(+)</span>
-        </summary>
-        <div class="details-content">
-            Pointus may now auto launch at login (configurable).
-        </div>
-    </details></li>
-    <li><details>
-        <summary>
-            <span class="title">User presets</span>
-            <span class="toggle-hint">(+)</span>
-        </summary>
-        <div class="details-content">
-            We have now added 3 additional slots in the preset menu for completely new user customized presets. The already available presets are of course still fully user-configurable as always.
-        </div>
-    </details></li>
+    <li>
+        <details>
+            <summary>
+                <span class="title">Halloween (background effect)</span>
+                <span class="toggle-hint">(+)</span>
+            </summary>
+            <div class="details-content">
+                Give your screen a themed overlay with gnarled tree trunks, kreeping fog,
+                spiderwebs, bats and drifting ghosts. Not as scary as it may sound. ;-)
+            </div>
+        </details>
+    </li>
+    <li>
+        Preview/demo of PRO presets
+    </li>
+    <li>
+        <details>
+            <summary>
+                <span class="title">Auto launch at login.</span>
+                <span class="toggle-hint">(+)</span>
+            </summary>
+            <div class="details-content">
+                Pointus may now auto launch at login (configurable).
+            </div>
+        </details>
+    </li>
+    <li>
+        <details>
+            <summary>
+                <span class="title">User presets</span>
+                <span class="toggle-hint">(+)</span>
+            </summary>
+            <div class="details-content">
+                We have now added 3 additional slots in the preset menu for completely new user
+                customized presets. The already available presets are of course still fully
+                user-configurable as always.
+            </div>
+        </details>
+    </li>
 </ul>
 
-<h3>Updates & fixes</h3>
+<h3>UPDATES & FIXES</h3>
 <ul>
     <li>
-        Laser pointer now supports drawing laser trails (holding a modifier key) that automatically dissolves.
+        Laser pointer now supports drawing laser trails (holding a modifier key) that automatically
+        dissolves.
     </li>
-    <li>Setting windows are now floating freely without stopping interaction with desktop windows.</li>
-    <li>Fixed a Fish bug (Windows only) in the Aquarium preset. Also made fish getting caught acting more realistic.</li>
+    <li>Fixed a Fish bug (on Windows) in the Aquarium preset. Also made fish getting caught acting
+        more realistic.
+    </li>
     <li>UI refinements.</li>
     <li>Minor bug fixes and performance improvements.</li>
     <!--li>
@@ -297,10 +353,10 @@
 </body>
 </html>
             ]]></description>
-            <enclosure url="https://github.com/cudajo/pointus-releases/releases/download/v1.6.5/pointus_installer.dmg"
-                       length="105960312"
+            <enclosure url="https://github.com/cudajo/pointus-releases/releases/download/v1.6.9/pointus_installer.dmg"
+                       length="95137701"
                        type="application/octet-stream"
-                       sparkle:edSignature="JSe4Orl6J7jXrMaWaAYBecy1MYgUdb5fA8tMMiOhBFiM7MOlw/9Zi22lyIOCdGRctlFU5/q5/IxNg0MFvnZZAg==" />
+                       sparkle:edSignature="dbbpbFDoCEP0G7w/iKKVVynRood4YKvp+TNTwMvmrOF5LW5GXXsZCt0eQ3/LWsIE56oXk/EGNi1Pc67fWmMbCA==" />
         </item>
     </channel>
 </rss>
